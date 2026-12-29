@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Click Counter</title>
+  </head>
+  <body>
+    <h1>Click Counter</h1>
+    <p>Count: <span data-testid="count">0</span></p>
+    <button id="add">Add one</button>
+    <button id="reset">Reset</button>
+    <script>
+      let count = 0;
+      const output = document.querySelector('[data-testid="count"]');
+      document.getElementById("add").onclick = () => {
+        output.textContent = ++count;
+      };
+      document.getElementById("reset").onclick = () => {
+        output.textContent = count = 0;
+      };
+    </script>
+  </body>
+</html>
